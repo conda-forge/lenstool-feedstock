@@ -1,5 +1,5 @@
 {% set name = "lenstool" %}
-{% set version = "9.0.0" %}
+{% set version = "9.3.2" %}
 
 package:
   name: "{{ name|lower }}"
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://git-cral.univ-lyon1.fr/{{ name }}/{{ name }}/-/archive/{{ version }}/{{ name }}-{{ version }}.tar.gz
-  sha256: a87212fac90fabe61e37fa10a4336fbb4c432ce84e5fe39016166883e1118c32
+  sha256: 3c75c81731e81e31c12a4978612af30f3c289b0c89ae386838a9c0d123d2fcd2
 
 build:
   number: 0
